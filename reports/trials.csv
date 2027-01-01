@@ -1,0 +1,7 @@
+run_utc,idea,stage,result,detail
+2027-01-01T07:49:40+00:00,funding-reset-short,score,fail,"{""lead"": 9, ""redteam"": 8}"
+2027-01-01T07:49:40+00:00,weekend-move-fade,score,fail,"{""lead"": 9, ""redteam"": 8}"
+2027-01-01T07:49:40+00:00,panic-hour-long,score,pass,"{""lead"": 10, ""redteam"": 9}"
+2027-01-01T07:49:40+00:00,round-number-sweep-fade,score,fail,"{""lead"": 8, ""redteam"": 8}"
+2027-01-01T07:49:47+00:00,panic-hour-long,napkin,pass,"{""distinct_events_available"": 192, ""events"": 20, ""controls"": 20, ""moved_as_predicted"": 14, ""median_after_fees_pct"": 1.354, ""ordinary_median_after_fees_pct"": 0.665, ""from"": ""2024-06-18 01:00:00+00:00"", ""to"": ""2025-03-07 00:00:00+00:00"", ""pass"": true}"
+2027-01-01T07:50:02+00:00,panic-hour-long,fake twins,fail,"{""trades"": 288, ""mean_after_fees_pct"": -0.3271, ""early_twin_pct"": -2.066, ""early_n"": 288, ""late_twin_pct"": -0.4282, ""late_n"": 286, ""btc_same_windows_pct"": 0.4792, ""signals_changed_by_future_data"": 0, ""pass"": false}"

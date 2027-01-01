@@ -7,3 +7,8 @@ env/
 venv/
 data/*.db
 .streamlit/
+# AI Trading Desk: rebuilt by data/download.py; hidden data never enters git
+data/research/
+data/holdout/
+engine/state.json*
+.pytest_cache/

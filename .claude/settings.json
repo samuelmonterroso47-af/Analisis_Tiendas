@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(.env)", "Edit(.env)",
+      "Edit(risk/**)", "Edit(STOP.flag)",
+      "Read(data/holdout/**)", "Edit(data/holdout/**)",
+      "Edit(.claude/settings.json)", "Edit(.claude/hooks/**)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [{"matcher": "*", "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/guard.py\""}]}],
+    "PostToolUse": [{"matcher": "Bash", "hooks": [{"type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/log_test.py\""}]}]
+  }
+}
