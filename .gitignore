@@ -12,3 +12,4 @@ data/research/
 data/holdout/
 engine/state.json*
 .pytest_cache/
+reports/scan_latest.json
