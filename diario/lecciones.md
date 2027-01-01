@@ -10,3 +10,10 @@
   dinero estaba fuera del mercado. Mirar siempre la versión pura.
 - Pendiente del dueño: tope de riesgo conjunto y qué hacer con lo abierto
   al perder un 3% en un día.
+
+## 2027-01-01 - 002 Ruptura (SUSPENDIDA)
+- Salió bien: cayó mucho menos que aguantar, también con todo el dinero.
+- Salió mal: perdió un 3,71% en el examen y solo ganó a 350 de 1.000
+  versiones al azar. Las comisiones no son la causa.
+- Aprendido: una ganancia histórica enorme puede venir de una sola moneda
+  (SOL, 83%). Mirar siempre el reparto por moneda.
