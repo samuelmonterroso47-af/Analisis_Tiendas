@@ -24,3 +24,13 @@
   1.000 versiones al azar.
 - Aprendido: comprar la que más subió en 90 días llegó tarde en este
   examen. En el ajuste, el 86% de la ganancia venía de 3 operaciones.
+
+## 2027-01-01 - 003 Rebote (SUSPENDIDA)
+- Salió bien: única de las cuatro que gana en el examen (+2,79%), y
+  aguanta el doble de comisiones.
+- Salió mal: sin sus tres mejores operaciones pierde, gana a 924 de 1.000
+  versiones al azar (mínimo 950) y perdió un 3,27% en el ajuste.
+- Aprendido: quedarse cerca del umbral no es aprobar. No se repite el
+  sorteo con otra semilla hasta que salga bien.
+- Aprendido: varias monedas compradas el mismo día cuentan casi como una
+  sola operación.
