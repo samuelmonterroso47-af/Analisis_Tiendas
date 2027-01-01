@@ -17,3 +17,10 @@
   versiones al azar. Las comisiones no son la causa.
 - Aprendido: una ganancia histórica enorme puede venir de una sola moneda
   (SOL, 83%). Mirar siempre el reparto por moneda.
+
+## 2027-01-01 - 004 Rotación (SUSPENDIDA)
+- Salió bien: los límites de riesgo contuvieron la pérdida (-4,93%).
+- Salió mal: con todo el dinero perdió un 64,70% y solo ganó a 72 de
+  1.000 versiones al azar.
+- Aprendido: comprar la que más subió en 90 días llegó tarde en este
+  examen. En el ajuste, el 86% de la ganancia venía de 3 operaciones.
