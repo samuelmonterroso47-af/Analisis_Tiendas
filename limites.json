@@ -1,0 +1,5 @@
+{
+  "riesgo_maximo_por_operacion_pct": 1.0,
+  "perdida_maxima_diaria_pct": 3.0,
+  "caida_maxima_desde_maximo_pct": 15.0
+}
