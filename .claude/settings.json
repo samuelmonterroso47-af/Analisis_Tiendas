@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(.env)",
+      "Edit(.env)",
+      "Edit(limites.json)",
+      "Edit(.claude/settings.json)"
+    ]
+  }
+}
