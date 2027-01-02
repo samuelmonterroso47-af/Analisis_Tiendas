@@ -65,3 +65,22 @@ New predictions waiting for a score.
 - Data needed: 1h candles only.
 - Source: https://www.newyorkfed.org/research/staff_reports/sr150 (read as a search summary, not the full paper). It supports that stop orders bunch just beyond round numbers in currency markets in the 1990s. It also found that moves tend to CONTINUE for hours after stops are hit, which argues against a blind fade; that is why this card requires the close back inside. The fade after a failed break, and its use in crypto: general reasoning, unverified
 - Written at: 2027-01-01 07:46 UTC
+
+## trapped-shorts-long - Late shorts under water in a falling market
+- Behavior: after about two weeks of falling prices, the first hourly close above every price of the last 3 days puts all recent short sellers at a loss at once. Their buying to get out pushes price further up over the next day.
+- Why it repeats / who is forced: a falling market attracts late short sellers, often with borrowed money. A close above the highest price of the last 72 hours means anyone who opened a short in those 72 hours and still holds it is losing, before fees and funding, whatever price they got. Their stops usually sit just above recent highs, and the exchange closes the most leveraged ones at market. Closing a short is a market buy, so each forced exit pushes toward the next one.
+- Stand-in warning: we have no liquidation or open-interest feed. Price proves recent shorts are losing, not how many there are or that they are being closed. Shorts opened earlier in the fall may still be in profit and are not forced.
+- Exact trigger: for each 1h candle t, RAW(t) is true when close(t) > the highest high of the 72 candles before t (t not included) AND close(t) / close(t-336) - 1 <= -8.0%. The event happens when RAW(t) is true and RAW was false for all 72 previous candles. Known at the close of candle t. If any candle needed for RAW(t) or for those 72 earlier RAW values is missing, no event.
+- Direction: long only. Entry at the open of candle t+1. There is no mirrored short version.
+- Stop: 4% below entry.
+- Timed exit: 24 hours after entry, at the open of the candle at entry + 24h.
+- Settings (3, fixed now): recent window 72h (used for both the high and the quiet period); downtrend length 336h (14 days); downtrend size 8.0%. Stop and exit are also fixed and are not to be tuned.
+- Why these numbers: 72h is long enough to hold several days of new shorts; 14 days at -8% is a fall plain enough to attract them on all four coins. Chosen by reasoning, not by looking at results.
+- Expected move vs cost: guess of about 0.8-1.2% average before costs, against about 0.2% normal round-trip cost and more under triple slippage. Medium margin, not a wide one: part of the squeeze is already over when the candle closes.
+- Expected frequency: rough guess 100-200 events across the 4 coins in the research period; could fall short of 150. Not checked on data. It needs a two-week fall, which bull years also have, but bear years should give more. Coins often trigger together, so independent events are fewer.
+- What would disprove it: average net result <= 0 after costs; or no better than the same coin 24h earlier/later; or the same 72h-high break WITHOUT the 14-day fall works as well (then it is ordinary trend following and trapped shorts are irrelevant); or profit only from one year or one coin; or fewer than about 150 events.
+- Main rival explanation: in a falling market, holders who are stuck sell into every bounce, so the break fails and this loses.
+- Not a repeat: panic-hour-long buys right after a crash hour; this buys strength, days later, and the forced traders are short sellers, not longs. round-number-sweep-fade bets against a failed break of a round price; this goes with a confirmed break of a recent high, with no round number. No funding or calendar is used.
+- Data needed: 1h candles only, one coin at a time. No BTC reference needed.
+- Source: https://www.newyorkfed.org/research/staff_reports/sr150 (known only from the search summary noted in the card above, not read in full) says moves tend to continue for hours after stops are hit, in 1990s currency markets. https://www.bybit.com/en/wiki/article/bitcoin-short-squeeze-how-it-affects-btc-price/ (seen in search summary only; an exchange's teaching page, not evidence of profit) describes forced short closing as buying that feeds itself. The two-week fall, the 72h high and the 24h holding time: general reasoning, unverified
+- Written at: 2027-01-02 00:52 UTC

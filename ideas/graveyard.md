@@ -20,3 +20,8 @@ Each entry: behavior, trigger, date, failed stage, evidence. A renamed copy is r
 - died: 2027-01-01 07:50 UTC, stage: fake twins
 - evidence: {'trades': 288, 'mean_after_fees_pct': -0.3271, 'early_twin_pct': -2.066, 'early_n': 288, 'late_twin_pct': -0.4282, 'late_n': 286, 'btc_same_windows_pct': 0.4792, 'signals_changed_by_future_data': 0, 'pass': False}
 - card and exact trigger: ideas/inbox.md, `## panic-hour-long`
+
+## trapped-shorts-long
+- died: 2027-01-02 00:53 UTC, stage: score
+- evidence: 8/12, needs 9. 120 events, under the card's own 150 floor; 86 of them in 2020-22. Outcomes never tested
+- card and exact trigger: ideas/inbox.md, `## trapped-shorts-long`
