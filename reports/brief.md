@@ -1,19 +1,23 @@
-# Parte - 2027-01-01, 6:46 (Guatemala)
-**En una línea:** 4 ideas probadas, 0 aprobadas. Nada está operando.
+# Parte - 2027-01-02, 6:46 (Guatemala)
+**En una línea:** 1 idea nueva, enterrada. Van 5 probadas y 0 aprobadas. Nada está operando.
 
-**Durante la noche:** tras crear las 4 primeras ideas, el escáner no propuso más: el cupo diario es de 4 (día UTC).
+**Desde el parte anterior**
+- trapped-shorts-long: comprar cuando el precio rompe su máximo de 3 días tras dos semanas de caída. Nota 8 de 12 (mínimo 9). Solo 120 casos; su ficha pedía 150. No se probó si ganaba.
 
-| Idea | Nota final (mínimo 9) | Filtro rápido | Gemelos falsos | Estado |
-|---|---|---|---|---|
-| panic-hour-long | 9 | 14 de 20, pasa | -0,33% por operación tras costes | enterrada |
-| funding-reset-short | 8 | no llegó | no llegó | enterrada |
-| weekend-move-fade | 8 | no llegó | no llegó | enterrada |
-| round-number-sweep-fade | 8 | no llegó | no llegó | enterrada |
+**Total acumulado**
+
+| Idea | Hasta dónde llegó | Cifra |
+|---|---|---|
+| panic-hour-long | gemelos falsos | -0,33% por operación tras costes (histórico) |
+| funding-reset-short | nota | 8 de 12 |
+| weekend-move-fade | nota | 8 de 12 |
+| round-number-sweep-fade | nota | 8 de 12 |
+| trapped-shorts-long | nota | 8 de 12 |
 
 - **Motor:** ninguna estrategia aprobada. 0 operaciones y 0 señales saltadas.
 - **Datos ocultos:** sin abrir.
-- **Faltan:** liquidaciones, funding en vivo y fechas aprobadas de desbloqueos (data/calendar.csv está vacío).
+- **Faltan:** liquidaciones, funding en vivo y fechas aprobadas de desbloqueos.
 
 **Decisiones tuyas:** ninguna obligatoria hoy.
 
-Fuentes: reports/trials.csv, reports/scores.md, reports/paper_trades.csv, reports/skipped.csv, reports/scan_latest.json.
+Fuentes: reports/trials.csv, reports/scores.md, reports/paper_trades.csv, reports/skipped.csv, reports/scan_latest.json, data/calendar.csv.
