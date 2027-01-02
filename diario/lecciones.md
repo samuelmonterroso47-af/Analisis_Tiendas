@@ -34,3 +34,11 @@
   sorteo con otra semilla hasta que salga bien.
 - Aprendido: varias monedas compradas el mismo día cuentan casi como una
   sola operación.
+
+## 2027-01-01 - 005 Cambio de mes (SUSPENDIDA)
+- Salió bien: repartir un 1% de riesgo entre las cuatro monedas contuvo la
+  peor cesta en un 1,000% de la cuenta y el peor día del examen en -1,18%.
+- Salió mal: perdió un 1,90% en el examen y solo ganó a 448 de 1.000
+  versiones al azar. Toda la ganancia histórica venía de 2021.
+- Aprendido: un efecto publicado en estudios puede no seguir vivo. Mirar
+  siempre el resultado año por año.
